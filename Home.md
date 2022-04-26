@@ -1,1 +1,3 @@
-Welcome to the mochi wiki!
+## Welcome to the Mochi wiki!
+
+Inspired by [Medium](https://medium.com/)
