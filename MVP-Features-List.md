@@ -23,7 +23,7 @@
 * Logged in Users can unlike a story.
 * Logged out Users will not be able to like/unlike a story.
 
-## Categories
+## Topics/Categories
 * Logged in Users can navigate and search stories by categories.
 * Logged in Users can add / remove a category to their own story.
  
