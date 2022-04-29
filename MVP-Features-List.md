@@ -30,14 +30,14 @@
 ## Bonus Features:
 ### Follows and feed 
 * Logged in Users can follow / unfollow other Users from their stories, adding/removing the user to ```Follows``` without refreshing/redirecting from the page.
-* Logged in user can view a list of who they are following without refreshing/redirecting from their profile page. 
-* Logged in Users can view a list of Users who are following them number of following / followers they have.
-* Logged in Users can view the number of other Users are following / followers.
+* Logged in Users can view a list of who they are following without refreshing/redirecting from their profile page. 
+* Logged in Users can view a list of Users who are following them and the number of following / followers they have.
+* Logged in Users can view the number of other Users following / followers.
 
 ### Bookmarks
-* Logged in Users can save / unsave stories to a bookmark.
-* Logged in Users can view their saved stories.
-* Logged in Users can rename their saved bookmark.
+* Logged in Users can save / unsave stories to a bookmark from their profile page.
+* Logged in Users can view their saved stories from their profile page.
+* Logged in Users can rename their saved bookmark from their profile page.
 
 ### AWS Upload
 * photos uploaded to the site will be stored on AWS.
