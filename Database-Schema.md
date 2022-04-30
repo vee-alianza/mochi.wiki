@@ -1,7 +1,6 @@
 [Database Diagram](https://drawsql.app/vee-alianza/diagrams/mochi)
 
-![image](https://user-images.githubusercontent.com/92604480/166090001-684b586e-7688-4d92-bd9d-9d42a7dd7205.png)
-
+![image](https://user-images.githubusercontent.com/92604480/166094520-7aa7b100-9558-4a2d-a852-a7e258c94035.png)
 
 
 ## Users
