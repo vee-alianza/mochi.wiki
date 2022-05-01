@@ -1,6 +1,6 @@
 [Database Diagram](https://drawsql.app/vee-alianza/diagrams/mochi)
 
-![image](https://user-images.githubusercontent.com/92604480/166094520-7aa7b100-9558-4a2d-a852-a7e258c94035.png)
+![image](https://user-images.githubusercontent.com/92604480/166137649-5d48c504-3f2f-44eb-b93c-d741a4d6e9a0.png)
 
 
 ## Users
@@ -17,17 +17,19 @@
 * A ```User``` **.hasMany** ```stories```
 
 ## Stories
-| Column Name | Data Type   | Details              |   
-|:-----------:|:-----------:|:--------------------:|
-| id          | integer     | serial, not null, PK |   
-| title       | string(100) | not null             |   
-| image       | string(255) | not null             |   
-| content     | text        | not null             |   
-| userId      | integer     | not null, FK         |   
-| about       | text        |                      |  
-
-
+| Column name  | Data Type | Details              |
+|:------------:|:---------:|:--------------------:|
+| id           | integer   | serial, not null, PK |
+| title        | string    | not null             |
+| recipe       | text      | not null             |
+| ingredients  | text      | not null             |
+| instructions | text      | not null             |
+| timeframe    | string    | not null             |
+| image        | string    | not null             |
+| userId       | integer   | not null, FK         |
+*A ````Story```
 *FOREIGN KEY ```userId``` REFERENCES ```Users(id)```
+
 ## Comments
 | Column Name | Data Type   | Details              |   
 |:-----------:|:-----------:|:--------------------:|
