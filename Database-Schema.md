@@ -27,8 +27,9 @@
 | timeframe    | string    | not null             |
 | image        | string    | not null             |
 | userId       | integer   | not null, FK         |
-*A ````Story```
-*FOREIGN KEY ```userId``` REFERENCES ```Users(id)```
+
+* A ```Story```
+* FOREIGN KEY ```userId``` REFERENCES ```Users(id)```
 
 ## Comments
 | Column Name | Data Type   | Details              |   
