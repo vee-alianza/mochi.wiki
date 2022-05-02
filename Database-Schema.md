@@ -14,7 +14,10 @@
 | about          | text          |                      |   
 | profileImage   | string(255)   | not null             |   
 
-* A ```User``` **.hasMany** ```stories```
+* A ```user``` **.hasMany** ```stories```
+* A ```user``` **.hasMany** ```stories```
+* A ```user``` **.hasMany** ```stories```
+
 
 ## Stories
 | Column name  | Data Type | Details              |
