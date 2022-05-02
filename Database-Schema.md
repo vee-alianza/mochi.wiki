@@ -15,8 +15,10 @@
 | profileImage   | string(255)   | not null             |   
 
 * A ```user``` **.hasMany** ```stories```
-* A ```user``` **.hasMany** ```stories```
-* A ```user``` **.hasMany** ```stories```
+* A ```user``` **.hasMany** ```comments```
+* A ```user``` **.hasMany** ```commentLikes```
+* A ```user``` **.hasMany** ```bookmarks```
+* A ```user``` **.hasMany** ```follows```
 
 
 ## Stories
@@ -31,7 +33,11 @@
 | image        | string    | not null             |
 | userId       | integer   | not null, FK         |
 
-* A ```Story```
+* A ```story``` **.hasMany** ```comments```
+* A ```story``` **.hasMany** ```storyLikes```
+* A ```story``` **.hasMany** ```bookmarks```
+* A ```story``` **.belongsTo** ```user```
+* A ```story``` **.belongsTo** ```category```
 * FOREIGN KEY ```userId``` REFERENCES ```Users(id)```
 
 ## Comments
