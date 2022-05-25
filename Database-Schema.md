@@ -1,4 +1,3 @@
-[Database Diagram](https://drawsql.app/vee-alianza/diagrams/mochi)
 
 ![image](https://user-images.githubusercontent.com/92604480/166190529-87c17058-8cc0-473e-b587-cf8c9b1851bf.png)
 
